@@ -10,7 +10,7 @@ import androidx.appcompat.app.AppCompatActivity;
 
 public class MainActivity extends AppCompatActivity {
 
-    private static final String TARGET_URL = "http://192.168.115.245:50000/jKarat-web/jkarat.bde.basis.bdedesktop.risc?ccstyle=jkaratstandard&firm=2&jkaraturl=amRiYzpwb3N0Z3Jlc3FsOi8vMTkyLjE2OC4xMTUuMjQ1L0pLQVJBVEFEVEE=";
+    private static final String TARGET_URL = "http://192.168.115.245:50000/jKarat-web/jkarat.basis.jkaratstartbean.risc?ccstyle=jkaratscanner&startbean=jkarat.lager.ui.ScannerMenueUI&firm=1&jkaraturl=amRiYzpwb3N0Z3Jlc3FsOi8vMTkyLjE2OC4xMTUuMjQ1L0pLQVJBVEFEVEEK";
 
     private WebView webView;
 
